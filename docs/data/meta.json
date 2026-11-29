@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-29T12:56",
+ "updated": "2026-11-29T23:20",
  "sources": {
   "mptenders": {
    "name": "MP Tenders",
    "ok": false,
-   "at": "2026-11-29T12:56"
+   "at": "2026-11-29T23:20"
   },
   "rajasthan": {
    "name": "Rajasthan eProc",
    "ok": false,
-   "at": "2026-11-29T12:56"
+   "at": "2026-11-29T23:20"
   },
   "gem": {
    "name": "GeM",
