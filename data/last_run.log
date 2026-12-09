@@ -1,3 +1,3 @@
-2026-12-09 05:44:31,767 ERROR scanner: mptenders FAILED: mptenders: organisation list is empty — the page layout may have changed — keeping previous data for this source
-2026-12-09 05:45:20,899 ERROR scanner: rajasthan FAILED: GET failed after 4 tries: https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))) — keeping previous data for this source
-2026-12-09 05:45:27,096 INFO scanner: DONE in 64s: 5236 open tenders ({'mptenders': 2240, 'rajasthan': 135, 'gem': 2861}), 88 grocery, 2 login(s)
+2026-12-09 20:58:17,965 ERROR scanner: mptenders FAILED: GET failed after 4 tries: https://mptenders.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page (HTTP 403) — keeping previous data for this source
+2026-12-09 20:59:04,811 ERROR scanner: rajasthan FAILED: GET failed after 4 tries: https://eproc.rajasthan.gov.in/nicgep/app?page=FrontEndTendersByOrganisation&service=page (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))) — keeping previous data for this source
+2026-12-09 20:59:49,995 INFO scanner: DONE in 123s: 4869 open tenders ({'mptenders': 2072, 'rajasthan': 127, 'gem': 2670}), 30 grocery, 2 login(s)
